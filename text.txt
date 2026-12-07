@@ -1,2 +1,2 @@
 лаба git
-работа с git
+master
