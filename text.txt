@@ -1,2 +1,7 @@
+ HEAD
 123
 master
+
+лабa 2
+работа с git
+ branch1
